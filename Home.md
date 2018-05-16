@@ -19,7 +19,7 @@ Como información adicional, varios archivos .bat para hacer una tarea similar (
 Cosas que puede que implemente adicionales, aunque por el momento no tengan uso en los Campeonatos de Las Noches Skyperas:
 
 * **Poder definir una NVRAM inicial**
-  * Esto puede ser útil si se quiere comenzar una partida dadas unas condiciones o cuando por ejemplo, una recreativa puede tardar hasta 30 minutos en encenderse la primera vez o requiere una serie de acciones como reiniciarla en su primer arranque.  
+  * Esto puede ser útil si se quiere comenzar una partida dadas unas condiciones o cuando por ejemplo, [una recreativa puede tardar hasta 30 minutos en encenderse la primera vez o requiere una serie de acciones como reiniciarla en su primer arranque](http://wiki.mamedev.org/index.php/FAQ:Games).  
   * Será usada antes de iniciar un intento; y que será guardada si se conserva la partida
   * Y a su vez, el poder reproducir dicha partida restaurando el estado inicial guardado junto la partida.
 
