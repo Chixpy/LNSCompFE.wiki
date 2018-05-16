@@ -13,7 +13,12 @@ El realizar sucesivos intentos de grabación a los juegos puede ser algo tedioso
 * Permite **reproducir las partida grabadas**
 * Se puede **crear un vídeo AVI** a partis de una partida grabada, aunque esto es haciendo uso de la propia exportación de MAME pudiendo llegar a ocupar bastante gigabytes.
 
-Como información adicional, varios archivos .bat para hacer una tarea similar (inclusive `record.bat` y `playback.bat` del propio WolfMAME) realmente realizan las copias de seguridad mal y funcionan porque asignan el directorio NVRAM al directorio `nul`
+Como información adicional, varios archivos .bat para hacer una tarea similar (inclusive `record.bat` y `playback.bat` del propio WolfMAME) realmente realizan las copias de seguridad mal y funcionan porque asignan el directorio NVRAM al directorio `nul`.
+
+Por otra parte sin ser cosas para el campeonato ofrece una serie de ventajas colaterales:
+
+* En versiones más actuales a WolfMAME 0.181 (versión usada en las competiciones por el momento), no están implementados los botones para grabar o reproducir archivos .inp, lo que hace más tedioso aún realizar los intentos. Y este programa supliría esas funciones de grabar y reproducir.
+* Por otra parte, parece ser que reiniciar la grabación con **MAYS+F3** funciona correctamente sólo si es ejecutado desde la línea de comandos. Por tanto este atajo se puede usar si se realizan los intentos con este frontend. OJO: Este atajo es útil para juegos en los que la NVRAM no afecta en la reproducción.
 
 ## Posibles ampliaciones ##
 Cosas que puede que implemente adicionales, aunque por el momento no tengan uso en los Campeonatos de Las Noches Skyperas:
