@@ -34,8 +34,7 @@ NOMBRE DEL JUEGO X
  : Aquí hay que prestar atención en no usar caracteres especiales (cuidado con **&**) para que el .bat no haga cosas raras
  : Este parámetro para cada juego (3 veces) intercalado con sus respectivas claves.
 FIN DEL CAMPEONATO
- : Fecha en la que finaliza el campeonato. Nada importante, solo usada para mostrar como recordatorio.
- : Esta pensada para usar 8 caracteres; por ejemplo: `DD/MM/AA`.
+ : Fecha en la que finaliza el campeonato. Nada importante, solo usada para mostrar como recordatorio. Por ejemplo: `DD/MM/AA`.
 EJECUTABLE (Wolf)MAME
  : Nombre del archivo ejecutable de WolfMAME (o la versión de MAME que se quiera usar).
  : Está definida defecto como `mamearcade.exe`, ya que en los paquetes de las competiciones del foro suele ser así.
