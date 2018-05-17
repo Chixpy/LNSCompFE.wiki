@@ -28,8 +28,8 @@ Cosas que puede que implemente adicionales, aunque por el momento no tengan uso 
   * Será usada antes de iniciar un intento; y que será guardada si se conserva la partida
   * Y a su vez, el poder reproducir dicha partida restaurando el estado inicial guardado junto la partida.
 
-# ¿LNSCompFE o LNSJugar? #
+# ¿LNSCompFE o LNSComp? #
 Bueno, realmente hacen lo mismo pero distintos por dentro y por fuera. Y se incluyen ambos en el paquete.
 
-* LNSJugar es un archivo por lotes de la línea de comando sin florituras; posiblemente más *productivo* y cómodo de usar con el teclado. 
+* LNSComp es un archivo por lotes de la línea de comando sin florituras; posiblemente más *productivo* y cómodo de usar con el teclado. 
 * LNSCompFE es un entorno gráfico más amigable para no iniciados que incluye cosas como poder previsualizar imágenes del juego, no esta restrigido a 3 juegos y otras cosas que pueden ser imposible o muy complicadas de hacer en un archivo bat.
