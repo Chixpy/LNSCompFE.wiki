@@ -22,23 +22,23 @@ Tras un poco de información inicial (¡¡LEELA!!) se te pedirá que introduzcas
 
 ### Parámetros: ###
 
-USUARIO
- : El nombre del usuario que va a grabar las partidas. Idealmente, sería conveniente poner el nombre de usuario en el foro LNS.
- : Esto sirve para diferenciar partidas en caso de que dos personas usen el programa en el mismo ordenador. Ya que las partidas grabadas y conservadas se guardan con el formato `<ClaveJuego> - <usuario> - <puntuación>.inp`.
-CLAVE DEL JUEGO X
- : Aquí se debe poner el nombre clave del juego usado por MAME. Dicho de otra forma el nombre del fichero zip (sin la extensión)
- : Por ejemplo, para el Street Fighter II el nombre clave usado es `sf2`.
- : Este parámetro para cada juego (3 veces) intercalado con sus respectivos nombres.
-NOMBRE DEL JUEGO X
- : Nombre con el que se quiera mostrar en pantalla del juego.
- : Aquí hay que prestar atención en no usar caracteres especiales (cuidado con **&**) para que el .bat no haga cosas raras
- : Este parámetro para cada juego (3 veces) intercalado con sus respectivas claves.
-FIN DEL CAMPEONATO
- : Fecha en la que finaliza el campeonato. Nada importante, solo usada para mostrar como recordatorio. Por ejemplo: `DD/MM/AA`.
-EJECUTABLE (Wolf)MAME
- : Nombre del archivo ejecutable de WolfMAME (o la versión de MAME que se quiera usar).
- : Está definida defecto como `mamearcade.exe`, ya que en los paquetes de las competiciones del foro suele ser así.
- : Esta opción permite utilizar el programa de forma personal con otra versión de MAME distinta. Tan solo indicar que a día de hoy, para las competiciones se debe usar exclusivamente WolfMAME 0.181
+* **Usuario**
+  * El nombre del usuario que va a grabar las partidas. Idealmente, sería conveniente poner el nombre de usuario en el foro LNS.
+  * Esto sirve para diferenciar partidas en caso de que dos personas usen el programa en el mismo ordenador. Ya que las partidas grabadas y conservadas se guardan con el formato `<ClaveJuego> - <usuario> - <puntuación>.inp`.
+* **CLAVE DEL JUEGO X**
+  * Aquí se debe poner el nombre clave del juego usado por MAME. Dicho de otra forma el nombre del fichero zip (sin la extensión)
+  * Por ejemplo, para el Street Fighter II el nombre clave usado es `sf2`.
+  * Este parámetro es preguntado para cada juego (3 veces) intercalado con sus respectivos nombres.
+* **Nombre del juego X**
+  * Nombre con el que se quiera mostrar en pantalla del juego.
+  * Aquí hay que prestar atención en no usar caracteres especiales (cuidado con **&**) para que el .bat no haga cosas raras
+  * Este parámetro es preguntado para cada juego (3 veces) intercalado con sus respectivas claves.
+* **Fin del campeonato**
+  * Fecha en la que finaliza el campeonato. Nada importante, solo usada para mostrar como recordatorio. Por ejemplo: `DD/MM/AA`.
+* **Ejecutable (Wolf)MAME**
+  * Nombre del archivo ejecutable de WolfMAME (o la versión de MAME que se quiera usar).
+  * Está definida defecto como `mamearcade.exe`, ya que en los paquetes de las competiciones del foro suele ser así.
+  * Esta opción permite utilizar el programa de forma personal con otra versión de MAME distinta. Tan solo indicar que a día de hoy, para las competiciones se debe usar exclusivamente WolfMAME 0.181
 
 Una vez introducido todo, el programa creará o modificará el archivo `LNSComp.ini` para guardar la configuración y usará ese archivo en las siguiente veces que se use.
 
@@ -50,22 +50,22 @@ Una vez se tiene configurado, el programa mostrará el Menú Principal y desde a
 
 Creo que son bastante intuitivas las opciones y las teclas usadas (mostradas entre corchetes):
 
-[1], [2], [3]
- : Permiten cambiar el juego seleccionado actualmente.
-Grabar INP [E]
- : Cuando se quieran realizar intentos se debe usar esta opción. Borra NVRAM, fuerza que el juego vaya al 100% aunque tenga que saltarse frames, etc.
-Reproducir INP [R]
- : Para reproducir un INP guardado.
-Crear AVI [V]
- : Para crear un archivo AVI de la partida.
-Practicar [P]
- : Ejecuta el juego sin grabar ningún INP. Tampoco borra la NVRAM, ni pone ninguna limitación.
-Ayuda [A]
- : Muestra un poco de ayuda, nada misterioso en el horizonte.
-Configuración [C]
- : Para cambiar la configuación del programa.
-Salir [0] y [O]
- : *Are you sure? Eat shit and die!*
+* **[1]**, **[2]**, **[3]**
+  * Permiten cambiar el juego seleccionado actualmente.
+* **Grabar INP [E]**
+  * Cuando se quieran realizar intentos se debe usar esta opción. Borra NVRAM, fuerza que el juego vaya al 100% aunque tenga que saltarse frames, etc.
+* **Reproducir INP [R]**
+  * Para reproducir un INP guardado.
+* **Crear AVI [V]**
+  * Para crear un archivo AVI de la partida.
+* **Practicar [P]**
+  * Ejecuta el juego sin grabar ningún INP. Tampoco borra la NVRAM, ni pone ninguna limitación.
+* **Ayuda [A]**
+  * Muestra un poco de ayuda, nada misterioso en el horizonte.
+* **Configuración [C]**
+  * Para cambiar la configuación del programa.
+* **Salir [0] y [O]**
+  * *Are you sure? Eat shit and die!*
 
 ## Grabar INP [E] ##
 
@@ -75,23 +75,23 @@ Esa opcion se ejecuta pulsando `E` en el menú principal.
 
 Con esta opción, se ejecutará MAME grabando un INP con la NVRAM limpia. Tras jugar y salir de MAME, se mostrará otro poco de información y realizará un par de preguntas:
 
-Puntuación
- : Básicamente es eso, la puntuación conseguida. Este dato tiene dos funciones:
- : * Es usado como diferenciador en caso de que se quiera conservar la partida; puesto que se guardan con el formato `<ClaveJuego> - <usuario> - <puntuación>.inp`
- : * Se guarda en el archivo que guarda el registro de los intentos (para poder usarlo para hacer gráficas y tal con una hoja de cálculo)
- : En los juegos que se compita a SpeedRun, aquí se puede poner el tiempo realizado (o una aproximación) ya sean frames o tiempo como tal.
- : Si se ha abortado el intento no hace falta introducir nada.
- : En este campo además puede extenderse para añadir un poco más de información que se quiera registrar (como por ejemplo el número de continuaciones), pero esto se explicará después un poco más.
-Conservar la partida
- : Esto es sencillo, pregunta si se desea conservar la partida o deseschar.
- : Si se conserva el archivo será copia a otro con nombre `<ClaveJuego> - <usuario> - <puntuación>.inp` y conservar la copia para cuando se realicen nuevos intentos.
- : Si no se conserva, no hace nada y vuelve al menú.
- : De todas formas el INP original `<ClaveJuego>.inp` se conserva hasta que se comience otra partida, por si se responde mal sin querer.
+* **Puntuación:** 
+  * Básicamente es eso, la puntuación conseguida. Este dato tiene dos funciones:
+    * Es usado como diferenciador en caso de que se quiera conservar la partida; puesto que se guardan con el formato `<ClaveJuego> - <usuario> - <puntuación>.inp`
+    * Se guarda en el archivo que guarda el registro de los intentos (para poder usarlo para hacer gráficas y tal con una hoja de cálculo)
+  * En los juegos que se compita a SpeedRun, aquí se puede poner el tiempo realizado (o una aproximación) ya sean frames o tiempo como tal.
+  * Si se ha abortado el intento no hace falta introducir nada.
+  * En este campo además puede extenderse para añadir un poco más de información que se quiera registrar (como por ejemplo el número de continuaciones), pero esto se explicará después un poco más.
+* **Conservar la partida**
+  * Esto es sencillo, pregunta si se desea conservar la partida o deseschar.
+  * Si se conserva el archivo será copia a otro con nombre `<ClaveJuego> - <usuario> - <puntuación>.inp` y conservar la copia para cuando se realicen nuevos intentos.
+  * Si no se conserva, no hace nada y vuelve al menú.
+  * De todas formas el INP original `<ClaveJuego>.inp` se conserva hasta que se comience otra partida, por si se responde mal sin querer.
 
 Tras esto restaurará la NVRAM original, registrará el intento en el archivo `<ClaveJuego>.csv` y volverá al menú principal.
 
-Nota
- : Si la partida ha durado menos de 60 segundos, las anteriores cuastiones no se realizarán ni se registrará el intento. Al igual que pasa en el anterior caso la partida grabada seguirá conservándose en `<ClaveJuego>.inp` hasta que se comience otra partida
+* **Nota**
+  * Si la partida ha durado menos de 60 segundos, las anteriores cuastiones no se realizarán ni se registrará el intento. Al igual que pasa en el anterior caso la partida grabada seguirá conservándose en `<ClaveJuego>.inp` hasta que se comience otra partida
 
 ![Opción GrabarINP cuando se juega durante menos de 60 segundos de LNSComp](img/LNSComp/NoCont.png)
 
@@ -141,8 +141,8 @@ Por otra parte, los AVI generados son convertidos a 60fps independientemente de 
 
 Una vez grabado el AVI posiblemente quieras corregir la relación de aspecto a 4:3 ([u otras...](https://www.arcade-museum.com/monitor.html)) y comprimirlo con tu editor de vídeo favorito.
 
-Nota
- : Para que Youtube muestre un vídeo a 60fps, el vídeo debe tener una altura de 720 o más. Así que si lo quieres subir ahí, posiblemente tengas que ampliar el tamaño del vídeo antes de hacerlo.
+* **Nota**
+  * Para que Youtube muestre un vídeo a 60fps, el vídeo debe tener una altura de 720 o más. Así que si lo quieres subir ahí, posiblemente tengas que ampliar el tamaño del vídeo antes de hacerlo.
 
 ## Ayuda [O] ##
 
