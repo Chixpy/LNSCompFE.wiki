@@ -25,7 +25,7 @@ Tras un poco de información inicial (¡¡LEELA!!) se te pedirá que introduzcas
 * **Usuario**
   * El nombre del usuario que va a grabar las partidas. Idealmente, sería conveniente poner el nombre de usuario en el foro LNS.
   * Esto sirve para diferenciar partidas en caso de que dos personas usen el programa en el mismo ordenador. Ya que las partidas grabadas y conservadas se guardan con el formato `<ClaveJuego> - <usuario> - <puntuación>.inp`.
-* **CLAVE DEL JUEGO X**
+* **Clave del juego X**
   * Aquí se debe poner el nombre clave del juego usado por MAME. Dicho de otra forma el nombre del fichero zip (sin la extensión)
   * Por ejemplo, para el Street Fighter II el nombre clave usado es `sf2`.
   * Este parámetro es preguntado para cada juego (3 veces) intercalado con sus respectivos nombres.
@@ -71,7 +71,7 @@ Creo que son bastante intuitivas las opciones y las teclas usadas (mostradas ent
 
 Esa opcion se ejecuta pulsando `E` en el menú principal.
 
-![Opción GrabarINP de LNSComp](img/LNSComp/GrabarINP.png)
+![Opción GrabarINP de LNSComp](img/LNSComp/GrabarInp.png)
 
 Con esta opción, se ejecutará MAME grabando un INP con la NVRAM limpia. Tras jugar y salir de MAME, se mostrará otro poco de información y realizará un par de preguntas:
 
