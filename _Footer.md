@@ -1,0 +1,1 @@
+(C) 2017-2018 Chixpy. Progrma publicado bajo licencia [GNU-GPL 3.0](https://github.com/Chixpy/LNSCompFE/blob/master/LICENSE)
