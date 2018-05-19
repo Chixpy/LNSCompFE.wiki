@@ -50,13 +50,13 @@ Otras cosas para LNSCompFE:
 Bueno, realmente hacen lo mismo pero distintos por dentro y por fuera. Y se incluyen ambos en el paquete.
 
 * LNSComp es un archivo por lotes de la línea de comando sin florituras; posiblemente más *productivo* y cómodo de usar con el teclado. 
-* LNSCompFE es un entorno gráfico más amigable para no iniciados que incluye cosas como poder previsualizar imágenes del juego, no estar limitado por otras cosas que pueden ser imposibles o muy complicadas de hacer en un archivo bat.
+* LNSCompFE es un entorno gráfico más amigable para no iniciados que incluye cosas como poder previsualizar imágenes del juego, no estar limitado por otras cosas que pueden ser complicadas de hacer en un archivo bat.
 
-Estas son algunas diferencias:
+Estas son algunas diferencias en su funcionamiento básico:
 
 | Característica | LNSComp | LNSCompFE |
-| -------------- |:-------:| ---------:|
-| Número de juegos | :worried: 3 | :simple_smile: Los que se quieran, tal vez limitado por el tamaño de los Radio Buttons |
-| Es obligatorio que el programa se encuentre en el mismo directorio de (Wolf)MAME | :worried: Sí | :simple_smile: No |
-| 32/64bits | :simple_smile: Ambos | :worried: Por el momento solo está compilado en 64bits |
-| Deben dejarse los directorios por defecto para NVRAM, HI y DIFF, y se fuerza a usar el directorio INP | :worried: Sí | :simple_smile: No |
+| -------------- |:-------:|:---------:|
+| Número de juegos | :worried: 3 | :smile: Los que se quieran, tal vez limitado por el tamaño de los Radio Buttons |
+| Es obligatorio que el programa se encuentre en el mismo directorio de (Wolf)MAME | :worried: Sí | :smile: No |
+| 32/64bits | :smile: Ambos | :worried: Por el momento solo está compilado en 64bits |
+| Deben dejarse los directorios por defecto para NVRAM, HI y DIFF, y se fuerza a usar el directorio INP | :worried: Sí | :smile: No |
