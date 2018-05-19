@@ -2,19 +2,33 @@ LNSComp.bat es la evolución de un archivo por lotes creado originalmente para f
 
 En el propio foro se han publicado versiones específicas para varios campeonatos. En dichas versiones, se debía modificar el propio archivo para adaptarlo para el uso con otros juegos. A partir de esta version se puede configurar desde propio programa sin editarlo.
 
+* [Dónde instalarlo](#d-nde-instalarlo)
+* [Configuración](#configuraci-n)
+  * [Parámetros:](#par-metros-)
+* [Menú Principal](#men--principal)
+* [Grabar INP [E]](#grabar-inp--e-)
+  * [Puntuación](#puntuaci-n)
+    * [SpeedRun](#speedrun)
+    * [Continuaciones](#continuaciones)
+* [Reproducir INP [R]](#reproducir-inp--r-)
+* [Grabar AVI [V]](#grabar-avi--v-)
+* [Ayuda [O]](#ayuda--o-)
+* [Practicar [P]##](#practicar--p---)
+* [Salir [0] y [O]](#salir--0--y--o-)
+
 ## Dónde instalarlo ##
 
 O dicho de otro modo... Dónde copiar el archivo `LNSComp.bat`.
 
-Posiblemente lo primero que hay que hacer es descomprimirlo del `LNSCompFE.7z` que te habrás descargado.
+Posiblemente lo primero que hay que hacer es descomprimirlo del `LNSCompFE.7z` que te habrás descargado. Aunque la últimísima versión, independientemente de la versión de LNSCompFE publicada se puede ver en [este enlace](https://raw.githubusercontent.com/Chixpy/LNSCompFE/master/bin/LNSComp.bat) (Usa el boton derecho del ratón para descargarlo en vez de verlo en el navegador).
 
-Se debe copiar **en el mismo directorio del ejecutable del (Wolf)MAME** que se vaya a usar.
+`LNSComp.bat` se debe copiar **en el mismo directorio del ejecutable del (Wolf)MAME** que se vaya a usar.
 
-Tras esto, y a gusto del consumidor, se puede crear un acceso directo dónde quieras.
+Tras esto, y a gusto del consumidor, se puede crear un acceso directo dónde se quiera.
 
 ## Configuración ##
 
-Lo primero que mostrará la primera vez será una serie de preguntas para configurar el programa. Otra forma de acceder a este formulario es pulsando `C` en el menú principal.
+Lo primero que mostrará la primera vez será una serie de preguntas para configurar el programa. Otra forma de acceder a este formulario para cambiarla es pulsando `C` en el menú principal.
 
 ![Configuración de LNSComp](img/LNSComp/Config.png)
 
@@ -113,7 +127,9 @@ Por lo demás estaría bien que estuvieran escritos de una forma amigable con la
 
 Si el número de continuaciones no computa en el tiempo o los puntos, registrar este dato no va más allá de la mera curiosidad y no hace falta añadirlo.
 
-Sin embargo, si se quiere añadir lo recomendable sería registrarlo de la siguiente forma: `<Puntos>,<Continuaciones>` o `<Tiempo>,<Continuaciones>`. Separado por coma y sin espacios alrededor.
+Sin embargo, si se quiere añadir lo recomendable sería registrarlo de la siguiente forma: `<Puntos>,<Continuaciones>` o `<Tiempo>,<Continuaciones>`. Separado por coma y sin espacios alrededor de dicha coma.
+
+Esto permitiría con una hoja de cálculo automatizar los cálculos a realizar porque realmente estamos añadiendo otra columna con ese dato.
 
 ## Reproducir INP [R] ##
 
