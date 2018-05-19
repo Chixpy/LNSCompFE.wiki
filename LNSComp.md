@@ -1,20 +1,20 @@
 LNSComp.bat es la evolución de un archivo por lotes creado originalmente para facilitar la grabación de partidas para los campeonatos de Las Noches Skyperas.
 
-En el propio foro se han publicado versiones específicas para varios campeonatos. En dichas versiones, se debía modificar el propio archivo para adaptarlo para el uso con otros juegos. A partir de esta version se puede configurar desde propio programa sin editarlo.
+En el propio foro se han publicado versiones específicas para varios campeonatos. En dichas versiones, se debía modificar el propio archivo para adaptarlo para el uso con otros juegos. A partir de esta version se puede configurar desde propio programa sin editarlo.-
 
-* [Dónde instalarlo](#d-nde-instalarlo)
-* [Configuración](#configuraci-n)
-  * [Parámetros:](#par-metros-)
-* [Menú Principal](#men--principal)
-* [Grabar INP [E]](#grabar-inp--e-)
-  * [Puntuación](#puntuaci-n)
+* [Dónde instalarlo](#dónde-instalarlo)
+* [Configuración](#configuración)
+  * [Parámetros:](#parámetros)
+* [Menú Principal](#menú-principal)
+* [Grabar INP [E]](#grabar-inp-e)
+  * [Puntuación](#puntuación)
     * [SpeedRun](#speedrun)
     * [Continuaciones](#continuaciones)
-* [Reproducir INP [R]](#reproducir-inp--r-)
-* [Grabar AVI [V]](#grabar-avi--v-)
-* [Ayuda [O]](#ayuda--o-)
-* [Practicar [P]##](#practicar--p---)
-* [Salir [0] y [O]](#salir--0--y--o-)
+* [Reproducir INP [R]](#reproducir-inp-r)
+* [Grabar AVI [V]](#grabar-avi-v)
+* [Ayuda [O]](#ayuda-o)
+* [Practicar [P]##](#practicar-p)
+* [Salir [0] y [O]](#salir-0-y-o)
 
 ## Dónde instalarlo ##
 
@@ -166,7 +166,7 @@ Esta pantalla:
 
 ![Ayuda de LNSComp](img/LNSComp/Ayuda.png)
 
-## Practicar [P]##
+## Practicar [P] ##
 
 Consiste en ejecutar el juego sin más y sin grabar INP, no borra NVRAM ni antes ni despues, funcionan savestates, cheats, etc.
 

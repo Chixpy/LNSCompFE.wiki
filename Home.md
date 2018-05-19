@@ -1,9 +1,9 @@
 # LNSCompFE #
 
 * [LNSCompFE](#lnscompfe)
-  * [Características](#caracter-sticas)
+  * [Características](#características)
   * [Posibles ampliaciones](#posibles-ampliaciones)
-* [¿LNSCompFE o LNSComp?](#-lnscompfe-o-lnscomp-)
+* [¿LNSCompFE o LNSComp?](#lnscompfe-o-lnscomp)
 
 LNSCompFE es un interfaz para facilitar la realización de intentos para las competiciones de [Las Noches Skyperas](http://nochesskyperas.1foro.com/). Aunque nada impide su utilización para un uso personal de grabación de partidas con (Wolf)MAME.
 
