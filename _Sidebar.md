@@ -1,4 +1,4 @@
 * [Inicio](Home)
-  * [LNSComp]
-  * [LNSCompFE]
+  * [LNSCompFE](LNSCompFE)
+  * [LNSComp](LNSComp)
 * [Descargas](https://github.com/Chixpy/LNSCompFE/releases)
