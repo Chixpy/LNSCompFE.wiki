@@ -1,6 +1,6 @@
 LNSComp.bat es la evolución de un archivo por lotes creado originalmente para facilitar la grabación de partidas para los campeonatos de Las Noches Skyperas.
 
-En el propio foro se han publicado versiones específicas para varios campeonatos. En dichas versiones, se debía modificar el propio archivo para adaptarlo para el uso con otros juegos. A partir de esta version se puede configurar desde propio programa sin editarlo.-
+En el propio foro se han publicado versiones específicas para varios campeonatos. En dichas versiones, se debía modificar el propio archivo para adaptarlo para el uso con otros juegos. A partir de esta version se puede configurar desde propio programa sin editarlo.
 
 * [Dónde instalarlo](#dónde-instalarlo)
 * [Configuración](#configuración)
@@ -22,7 +22,7 @@ O dicho de otro modo... Dónde copiar el archivo `LNSComp.bat`.
 
 Posiblemente lo primero que hay que hacer es descomprimirlo del `LNSCompFE.7z` que te habrás descargado. Aunque la últimísima versión, independientemente de la versión de LNSCompFE publicada se puede ver en [este enlace](https://raw.githubusercontent.com/Chixpy/LNSCompFE/master/bin/LNSComp.bat) (Usa el boton derecho del ratón para descargarlo en vez de verlo en el navegador).
 
-`LNSComp.bat` se debe copiar **en el mismo directorio del ejecutable del (Wolf)MAME** que se vaya a usar.
+`LNSComp.bat` se debe copiar **en el mismo directorio del ejecutable del (Wolf)MAME** que se vaya a usar. Además el programa presupone que **no se ha cambiado la configuración de los directorios de NVRAM, HI y DIFF** y además ***fuerza que los INP se guarden en el directorio INP* para que funcione correctamente.
 
 Tras esto, y a gusto del consumidor, se puede crear un acceso directo dónde se quiera.
 
