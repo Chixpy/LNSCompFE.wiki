@@ -54,9 +54,9 @@ Bueno, realmente hacen lo mismo pero distintos por dentro y por fuera. Y se incl
 
 Estas son algunas diferencias:
 
-Característica | LNSComp | LNSCompFE
-------------------------------------
-Número de juegos | :worried: 3 | :simple_smile: Los que se quieran, tal vez limitado por el tamaño de los Radio Buttons-
-Es obligatorio que el programa se encuentre en el mismo directorio de (Wolf)MAME | :worried: Sí | :simple_smile: No
-32/64bits | :simple_smile: Ambos | :worried: Por el momento solo está compilado en 64bits
-Deben dejarse los directorios por defecto para NVRAM, HI y DIFF, y se fuerza a usar el directorio INP | :worried: Sí | :simple_smile: No
+| Característica | LNSComp | LNSCompFE |
+| -------------- |:-------:| ---------:|
+| Número de juegos | :worried: 3 | :simple_smile: Los que se quieran, tal vez limitado por el tamaño de los Radio Buttons |
+| Es obligatorio que el programa se encuentre en el mismo directorio de (Wolf)MAME | :worried: Sí | :simple_smile: No |
+| 32/64bits | :simple_smile: Ambos | :worried: Por el momento solo está compilado en 64bits |
+| Deben dejarse los directorios por defecto para NVRAM, HI y DIFF, y se fuerza a usar el directorio INP | :worried: Sí | :simple_smile: No |

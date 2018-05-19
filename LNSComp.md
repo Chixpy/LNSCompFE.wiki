@@ -3,7 +3,7 @@ LNSComp.bat es la evolución de un archivo por lotes creado originalmente para f
 En el propio foro se han publicado versiones específicas para varios campeonatos. En dichas versiones, se debía modificar el propio archivo para adaptarlo para el uso con otros juegos. A partir de esta version se puede configurar desde propio programa sin editarlo.
 
 * [Dónde instalarlo](#dónde-instalarlo)
-* [Configuración](#configuración)
+* [Configuración [C]](#configuración-c)
   * [Parámetros:](#parámetros)
 * [Menú Principal](#menú-principal)
 * [Grabar INP [E]](#grabar-inp-e)
@@ -13,7 +13,7 @@ En el propio foro se han publicado versiones específicas para varios campeonato
 * [Reproducir INP [R]](#reproducir-inp-r)
 * [Grabar AVI [V]](#grabar-avi-v)
 * [Ayuda [O]](#ayuda-o)
-* [Practicar [P]##](#practicar-p)
+* [Practicar [P]](#practicar-p)
 * [Salir [0] y [O]](#salir-0-y-o)
 
 ## Dónde instalarlo ##
@@ -26,7 +26,7 @@ Posiblemente lo primero que hay que hacer es descomprimirlo del `LNSCompFE.7z` q
 
 Tras esto, y a gusto del consumidor, se puede crear un acceso directo dónde se quiera.
 
-## Configuración ##
+## Configuración [C] ##
 
 Lo primero que mostrará la primera vez será una serie de preguntas para configurar el programa. Otra forma de acceder a este formulario para cambiarla es pulsando `C` en el menú principal.
 
@@ -66,19 +66,19 @@ Creo que son bastante intuitivas las opciones y las teclas usadas (mostradas ent
 
 * **[1]**, **[2]**, **[3]**
   * Permiten cambiar el juego seleccionado actualmente.
-* **Grabar INP [E]**
+* **[Grabar INP [E]](#grabar-inp-e)**
   * Cuando se quieran realizar intentos se debe usar esta opción. Borra NVRAM, fuerza que el juego vaya al 100% aunque tenga que saltarse frames, etc.
-* **Reproducir INP [R]**
+* **[Reproducir INP [R]](#reproducir-inp-r)**
   * Para reproducir un INP guardado.
-* **Crear AVI [V]**
+* **[Grabar AVI [V]](#grabar-avi-v)**
   * Para crear un archivo AVI de la partida.
-* **Practicar [P]**
+* **[Practicar [P]](#practicar-p)**
   * Ejecuta el juego sin grabar ningún INP. Tampoco borra la NVRAM, ni pone ninguna limitación.
-* **Ayuda [A]**
+* **[Ayuda [O]](#ayuda-o)**
   * Muestra un poco de ayuda, nada misterioso en el horizonte.
-* **Configuración [C]**
+* **[Configuración [C]](#configuración-c)**
   * Para cambiar la configuación del programa.
-* **Salir [0] y [O]**
+* **[Salir [0] y [O]](#salir-0-y-o)**
   * *Are you sure? Eat shit and die!*
 
 ## Grabar INP [E] ##
