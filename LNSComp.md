@@ -20,7 +20,7 @@ En el propio foro se han publicado versiones específicas para varios campeonato
 
 O dicho de otro modo... Dónde copiar el archivo `LNSComp.bat`.
 
-Posiblemente lo primero que hay que hacer es descomprimirlo del `LNSCompFE.7z` que te habrás descargado. Aunque la últimísima versión, independientemente de la versión de LNSCompFE publicada se puede ver en [este enlace](https://raw.githubusercontent.com/Chixpy/LNSCompFE/master/bin/LNSComp.bat) (Usa el boton derecho del ratón para descargarlo en vez de verlo en el navegador).
+Posiblemente lo primero que hay que hacer es descomprimirlo del `LNSCompFE_X_X.7z` que te habrás descargado. Aunque la últimísima versión, independientemente de la versión de LNSCompFE publicada se puede ver en [este enlace](https://raw.githubusercontent.com/Chixpy/LNSCompFE/master/bin/LNSComp.bat) (Usa el boton derecho del ratón para descargarlo en vez de verlo en el navegador).
 
 `LNSComp.bat` se debe copiar **en el mismo directorio del ejecutable del (Wolf)MAME** que se vaya a usar. Además el programa presupone que **no se ha cambiado la configuración de los directorios de NVRAM, HI y DIFF** y además ***fuerza que los INP se guarden en el directorio INP* para que funcione correctamente.
 
@@ -55,6 +55,9 @@ Tras un poco de información inicial (¡¡LEELA!!) se te pedirá que introduzcas
   * Esta opción permite utilizar el programa de forma personal con otra versión de MAME distinta. Tan solo indicar que a día de hoy, para las competiciones se debe usar exclusivamente WolfMAME 0.181
 
 Una vez introducido todo, el programa creará o modificará el archivo `LNSComp.ini` para guardar la configuración y usará ese archivo en las siguiente veces que se use.
+
+* **Nota:**
+  * LNSComp y LNSCompFE usan distintos archivos de configuración independientes.
 
 ## Menú Principal ##
 
