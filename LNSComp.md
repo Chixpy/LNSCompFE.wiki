@@ -105,7 +105,7 @@ Con esta opción, se ejecutará MAME grabando un INP con la NVRAM limpia. Tras j
   * Si no se conserva, no hace nada y vuelve al menú.
   * De todas formas el INP original `<ClaveJuego>.inp` se conserva hasta que se comience otra partida, por si se responde mal sin querer.
 
-Tras esto restaurará la NVRAM original, registrará el intento en el archivo `<ClaveJuego>.csv` y volverá al menú principal.
+Tras esto restaurará la NVRAM original, registrará el intento en el archivo `LNSStats\<ClaveJuego>.csv` y volverá al menú principal.
 
 * **Nota**
   * Si la partida ha durado menos de 60 segundos, las anteriores cuastiones no se realizarán ni se registrará el intento. Al igual que pasa en el anterior caso la partida grabada seguirá conservándose en `<ClaveJuego>.inp` hasta que se comience otra partida
