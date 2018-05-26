@@ -31,6 +31,14 @@ Para cambiar la configuración del programa pulsa el botón `Editar configuraci�
 
 ### Parámetros: ###
 
+* **Ejecutable de MAME**
+  * Ruta al ejecutable de MAME. En caso de dejarse vacío buscará algunos nombres más comunes en el directorio dónde se encuentre el programa. (Preferentemente `mamearcade.exe`)  
+* **Directorio de imágenes**
+  * Directorio donde se buscarán las imágenes de los juegos. En caso de estar vacío se usará el definido en el archivo `MAME.ini` o el usado por defecto (`snap`).
+* **Listado de juegos**
+  * Listado de claves de juego, un juego por línea. A diferencia de LNSComp.bat; tan solo es necesaria la clave y no tiene porque ser obligatoriamente 3 juegos. 
+
+----
 
 * **Nota:**
   * LNSComp y LNSCompFE usan distintos archivos de configuración independientes.
