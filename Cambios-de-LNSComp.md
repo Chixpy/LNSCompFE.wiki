@@ -5,6 +5,7 @@ La versión más actual independientemente de la versión de LNSCompFE publicada
 ## Actual ##
 * Fuerza el directorio INP al grabar AVI y Reproducir INP (Ya estaba forzado al Grabar INP)
 * Cambiada la codificación del archivo a UTF8 y la salida de la consola a esa página de códigos para que se muestren los acentos independientemente del lenguaje usado en Windows.
+* Los archivos CSV guardan en la carpeta `LNSStats`.
 
 ## LNSComp v1.0.0 ##
 * Fue publicada por separado.
