@@ -3,6 +3,11 @@ Lista de cambios hechos en LNSComp.
 La versión más actual independientemente de la versión de LNSCompFE publicada se puede ver en [este enlace](https://raw.githubusercontent.com/Chixpy/LNSCompFE/master/bin/LNSComp.bat) (Usa el boton derecho del ratón para descargarlo en vez de verlo en el navegador).
 
 ## Actual ##
+
+No se ha realizado ningún cambio importante desde la última publicación
+
+## LNSComp v1.1.0 ##
+* Publicado junto LNSCompFE 1.0.0
 * Fuerza el directorio INP al grabar AVI y Reproducir INP (Ya estaba forzado al Grabar INP)
 * Cambiada la codificación del archivo a UTF8 y la salida de la consola a esa página de códigos para que se muestren los acentos independientemente del lenguaje usado en Windows.
 * Los archivos CSV guardan en la carpeta `LNSStats`.

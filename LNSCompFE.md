@@ -19,6 +19,7 @@ LNSCompFE es un programa para facilitar la grabación de partidas para las compe
 El programa tiene las mismas funciones básicas que [LNSComp](LNSComp) pero más bonito y con ventanas. Aunque con algunos añadidos que no afectarán a ese comportamiento inicial:
 
 * Puede mostrar imágenes del juego.
+* Extrae automáticamente los nombres completos de los juegos, necesitando configurar solo sus respectivas claves.
 * No es necesario que el programa se encuentre el mismo directorio que el MAME a utilizar.
 * Lee `MAME.INI` para obtener los directorios de NVRAM, DIFF e INP. El directorio HI está definido como constante en el código del plugin de Hiscores, por tanto siempre será el mismo dentro del directorio de MAME a no ser que se edite a mano.
 * De todas formas, los INP para reproducir pueden estar en cualquier directorio.

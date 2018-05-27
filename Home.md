@@ -40,10 +40,6 @@ Cosas que puede que implemente adicionales en ambos archivos, aunque por el mome
   * Esto puede ser útil si se quiere comenzar una partida dadas unas condiciones o cuando por ejemplo, [una recreativa puede tardar hasta 30 minutos en encenderse la primera vez o requiere una serie de acciones como reiniciarla en su primer arranque](http://wiki.mamedev.org/index.php/FAQ:Games).  
   * Será usada antes de iniciar un intento; y que será guardada si se conserva la partida
   * Y a su vez, facilita el poder reproducir dicha partida o crear un AVI restaurando el estado inicial guardado junto la partida.
-  
-Otras cosas para LNSCompFE:
-
-* ****
 
 # ¿LNSCompFE o LNSComp? #
 
@@ -58,5 +54,5 @@ Estas son algunas diferencias en su funcionamiento básico:
 | -------------- |:-------:|:---------:|
 | Número de juegos | :worried: 3 | :smile: Los que se quieran, tal vez limitado por el tamaño de los Radio Buttons |
 | Es obligatorio que el programa se encuentre en el mismo directorio de (Wolf)MAME | :worried: Sí | :smile: No |
-| 32/64bits | :smile: Ambos | :worried: Por el momento solo está compilado en 64bits |
+| 32/64bits | :smile: Ambos | :smile: Compilado en 32bits para disfrute de todos |
 | Deben dejarse los directorios por defecto para NVRAM, HI y DIFF, y se fuerza a usar el directorio INP | :worried: Sí | :smile: No |
