@@ -1,15 +1,18 @@
-Por el momento y hasta que LNSCompFE esté más desarrollada no hay ayuda específica disponible.
+LNSCompFE es un programa para facilitar la grabación de partidas para las competiciones de [Las Noches Skyperas](http://nochesskyperas.1foro.com).
 
-Aunque por el momento puedo mostrar alguna imagen...
-
-Una versión muy inicial.
-![LNSCompFE Preview 1](img/LNSCompFE/TeaserXD1.png)
-
-Esto ya comienza a hacer algo.
-![LNSCompFE Preview 2](img/LNSCompFE/TeaserXD2.png)
-
-¡Ya funciona!. Solo falta depurar unas cosillas...
-![LNSCompFE Preview 3](img/LNSCompFE/TeaserXD3.png)
+* [Diferencias respecto a LNSComp](#diferencias-respecto-a-lnscomp)
+* [Instalación](#instalación)
+* [Ventana principal](#ventana-principal)
+* [Configuración](#configuración)
+  * [Parámetros:](#parámetros)
+* [Menú Principal](#menú-principal)
+* [Grabar INP](#grabar-inp)
+  * [Puntuación](#puntuación)
+    * [SpeedRun](#speedrun)
+    * [Continuaciones](#continuaciones)
+* [Reproducir INP](#reproducir-inp)
+* [Grabar AVI](#grabar-avi)
+* [Practicar [P]](#practicar)
 
 ## Diferencias respecto a LNSComp ##
 
@@ -18,6 +21,7 @@ El programa tiene las mismas funciones básicas que [LNSComp](LNSComp) pero más
 * Puede mostrar imágenes del juego.
 * No es necesario que el programa se encuentre el mismo directorio que el MAME a utilizar.
 * Lee `MAME.INI` para obtener los directorios de NVRAM, DIFF e INP. El directorio HI está definido como constante en el código del plugin de Hiscores, por tanto siempre será el mismo dentro del directorio de MAME a no ser que se edite a mano.
+* De todas formas, los INP para reproducir pueden estar en cualquier directorio.
 * No está limitado a 3 juegos, puede ser el número que se quiera. Aunque tener muchos hará que se visualice incorrectamente el TRadioGroup (Podría cambiarse a una TListBox, pero es más feo para pocas opciones).
 
 ## Instalación ##
@@ -26,7 +30,21 @@ Tan solo decomprime [`LNSCompFE_X_X.7z` dónde quieras](https://github.com/Chixp
 
 `LNSCompFE.exe` puede funcionar desde cualquier directorio, aunque es recomendable que esté en el mismo directorio del ejecutable del (Wolf)MAME que se vaya a usar. 
 
-Sin embargo, `LNSComp.bat` se debe copiar **en el mismo directorio del ejecutable del (Wolf)MAME** que se vaya a usar. Además el programa presupone que **no se ha cambiado la configuración de los directorios de NVRAM, HI y DIFF** y además ***fuerza que los INP se guarden en el directorio INP* para que funcione correctamente. [Para más información lee su página correspondiente](LNSComp).
+Sin embargo, `LNSComp.bat` se debe copiar **en el mismo directorio del ejecutable del (Wolf)MAME** que se vaya a usar. Además el programa presupone que **no se ha cambiado la configuración de los directorios de NVRAM, HI y DIFF** y además **fuerza que los INP se guarden en el directorio INP** para que funcione correctamente. [Para más información lee su página correspondiente](LNSComp).
+
+## Ventana principal ##
+
+Se trata de la ventana inicial del programa.
+
+![Ventana principal de LNSCompFE](img/LNSCompFE/Main.png)
+
+Desde aquí puedes:
+
+* Configurar el programa
+* Elegir un juego y comenzar una grabación, reproducirla, crear un AVI o probar el juego.
+* Pulsando la imagen superior se muestra la información de la versión.
+* Haciendo doble click en la imagen del juego la muestra en un visualizador de imágenes.
+* Por el momento no hay ningún Easter Egg con el Kodigo Konami XD
 
 ## Configuración ##
 
@@ -39,7 +57,8 @@ Para cambiar la configuración del programa pulsa el botón `Editar configuraci�
 * **Ejecutable de MAME**
   * Ruta al ejecutable de MAME. En caso de dejarse vacío buscará algunos nombres más comunes en el directorio dónde se encuentre el programa. (Preferentemente `mamearcade.exe`)  
 * **Directorio de imágenes**
-  * Directorio donde se buscarán las imágenes de los juegos. En caso de estar vacío se usará el definido en el archivo `MAME.ini` o el usado por defecto (`snap`).
+  * Directorio donde se buscarán las imágenes de los juegos. La única limitación es que no se encuentran si están dentro de un .zip (como era habitual hace tiempo) por ser lento extraerlas.
+  * En caso de estar vacío se usará el definido en el archivo `MAME.ini` o el usado por defecto (`snap`). Además de esta forma al pulsar F12 mientras se ejecuta MAME se mostrarán dichas imágenes.
 * **Listado de juegos**
   * Listado de claves de juego, un juego por línea. A diferencia de LNSComp.bat; tan solo es necesaria la clave y no tiene porque ser obligatoriamente 3 juegos. 
 
@@ -48,7 +67,7 @@ Para cambiar la configuración del programa pulsa el botón `Editar configuraci�
 * **Nota:**
   * LNSComp y LNSCompFE usan distintos archivos de configuración independientes.
   
-## Grabar INP [E] ##
+## Grabar INP ##
 
 Esa opcion se ejecuta pulsando `Grabar INP` en el menú principal.
 
@@ -68,6 +87,8 @@ Con esta opción, se ejecutará MAME grabando un INP con la NVRAM limpia. Tras j
   * Si se conserva el archivo será copia a otro con nombre `<ClaveJuego> - <usuario> - <puntuación>.inp` y conservar la copia para cuando se realicen nuevos intentos.
   * Si no se conserva, no hace nada y vuelve al menú.
   * De todas formas el INP original `<ClaveJuego>.inp` se conserva hasta que se comience otra partida, por si se responde mal sin querer.
+  
+Pulsar `[Enter]` es equivalente a apretar el botón `OK`, y solo conservará la partida si está marcada la correspondiente opción. Con `[ESC]`, `Cancelar` o pulsando la `X` de la ventana, NO se conservará independientemente de dicha opción. 
 
 Tras esto restaurará la NVRAM original, registrará el intento en el archivo `LNSStats\<ClaveJuego>.csv` y volverá al menú principal.
 

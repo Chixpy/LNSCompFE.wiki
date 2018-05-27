@@ -2,7 +2,7 @@ Lista de cambios hechos en LNSCompFE.
 
 ## Actual ##
 
-Hasta que no se publique la versión inicial... no puede haber cambios en la versión actual.
+Por el momento, no se ha añadido nada nuevo.
 
 ## LNSCompFE v1.0.0 ##
 
