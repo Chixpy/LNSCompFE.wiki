@@ -4,6 +4,13 @@ Lista de cambios hechos en LNSCompFE.
 
 No se ha cambiado nada por el momento.
 
+## LNSCompFE v1.0.2 ##
+
+[Publicada el 02/06/18](https://github.com/Chixpy/LNSCompFE/releases/tag/v1.0.2)
+
+* Añade la cabecera del CSV de estadísticas si se crea un archivo nuevo.
+* Cuando se pulsaba ESC en el formulario para introducir la puntuación, la puntuación introducida era ignorada en las estadísticas. Ahora se guarda el contenido de dicho campo de todas formas en dicho fichero.
+
 ## LNSCompFE v1.0.1 ##
 
 [Publicada el 28/05/18](https://github.com/Chixpy/LNSCompFE/releases/tag/v1.0.1)
