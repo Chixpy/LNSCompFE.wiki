@@ -4,6 +4,13 @@ Lista de cambios hechos en LNSCompFE.
 
 No se ha cambiado nada por el momento.
 
+## LNSCompFE v1.0.3 ##
+
+[Publicada el 05/06/18](https://github.com/Chixpy/LNSCompFE/releases/tag/v1.0.3)
+
+* Añadido botón para abrir las carpetas de MAME, imágenes, INP y NVRAM
+* Cambiado el orden de tabulación de tal forma que inicialmente esta activa la lista de juegos, en vez de el nick del jugar. De esta forma se puede elegir juego con las flechas directamente y se evita el borrar el nick sin querer.
+
 ## LNSCompFE v1.0.2 ##
 
 [Publicada el 02/06/18](https://github.com/Chixpy/LNSCompFE/releases/tag/v1.0.2)
