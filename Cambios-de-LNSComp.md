@@ -4,7 +4,7 @@ La versión más actual independientemente de la versión de LNSCompFE publicada
 
 ## Actual ##
 
-No se ha realizado ningún cambio importante desde la última publicación
+* Cuando se reproduce un INP o se crea un AVI; se pregunta por el INP antes de borrar la NVRAM. Dicho de otro modo, si se seleccionaba un fichero INP inválido en las, no se restauraba la NVRAM borrada.
 
 ## LNSComp v1.1.0 ##
 * Publicado junto LNSCompFE 1.0.0
