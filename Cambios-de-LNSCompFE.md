@@ -2,7 +2,8 @@ Lista de cambios hechos en LNSCompFE.
 
 ## Actual ##
 
-No se ha cambiado nada por el momento.
+* Arreglado un pequeño bug, cuando se limpiaba la lista de juegos en la configuraciónla imagen del último juego seleccionado antes de borralo se seguía mostrando.
+* Añadida en la ayuda que pasa si no se encuentra la clave del juego o hay una línea vacía.
 
 ## LNSCompFE v1.0.3 ##
 

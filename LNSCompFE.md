@@ -61,7 +61,9 @@ Para cambiar la configuración del programa pulsa el botón `Editar configuraci�
   * Directorio donde se buscarán las imágenes de los juegos. La única limitación es que no se encuentran si están dentro de un .zip (como era habitual hace tiempo) por ser lento extraerlas.
   * En caso de estar vacío se usará el definido en el archivo `MAME.ini` o el usado por defecto (`snap`). Además de esta forma al pulsar F12 mientras se ejecuta MAME se mostrarán dichas imágenes.
 * **Listado de juegos**
-  * Listado de claves de juego, un juego por línea. A diferencia de LNSComp.bat; tan solo es necesaria la clave y no tiene porque ser obligatoriamente 3 juegos. 
+  * Listado de claves de juego, un juego por línea. A diferencia de LNSComp.bat; tan solo es necesaria la clave y no tiene porque ser obligatoriamente 3 juegos.
+  * Si se deja una línea vacía esta aparece con `------`, por si se quiere usar como separador.
+  * Y si una clave de juego no es reconocido aparece como `Clave no encontrada: %0:s` 
 
 ----
 
