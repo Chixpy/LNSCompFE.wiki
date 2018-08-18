@@ -49,11 +49,11 @@ Desde aquí puedes:
 
 ## Configuración ##
 
-Para cambiar la configuración del programa pulsa el botón `Editar configuración` en la ventana principal para que se muestre la ventana de configuración.
+Para cambiar la configuración del programa pulsa el botón `Editar configuración` en la ventana principal para que se muestre la ventana de configuración. Tiene dos pestañas:
 
-![Configuración de LNSCompFE](img/LNSCompFE/Config.png)
+![Configuración básica de LNSCompFE](img/LNSCompFE/Config.png)
 
-### Parámetros: ###
+### Parámetros básicos: ###
 
 * **Ejecutable de MAME**
   * Ruta al ejecutable de MAME. En caso de dejarse vacío buscará algunos nombres más comunes en el directorio dónde se encuentre el programa. (Preferentemente `mamearcade.exe`)  
@@ -64,6 +64,15 @@ Para cambiar la configuración del programa pulsa el botón `Editar configuraci�
   * Listado de claves de juego, un juego por línea. A diferencia de LNSComp.bat; tan solo es necesaria la clave y no tiene porque ser obligatoriamente 3 juegos.
   * Si se deja una línea vacía esta aparece con `------`, por si se quiere usar como separador.
   * Y si una clave de juego no es reconocido aparece como `Clave no encontrada: %0:s` 
+
+![Configuración avanzada de LNSCompFE](img/LNSCompFE/Config2.png)
+  
+### Parámetros avanzados: ###
+
+* Parámetros adicionales
+  * Parámetros adicionales a añadir en la línea de comandos de la llamada a ejecución de (Wolf)MAME en cada una de las acciones que puede realizar el programa
+  * Algunos parámetros son añadidos por el propio programa de forma prederminada; de los cuales algunos son fijos para asegurar el correcto funcionamiento del programa y otros se pueden desactivar o modificar.
+  * Por ejemplo, **Reproducir INP** añade por defecto la barra de visualización de pulsaciones en el control; se trata de un parámetro opcional y se puede desactivar añadiendo el parámetro `-inpview 0` en la casilla correspondiente.
 
 ----
 
