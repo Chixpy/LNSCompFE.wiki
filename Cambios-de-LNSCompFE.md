@@ -1,10 +1,26 @@
 Lista de cambios hechos en LNSCompFE.
 
-## Actual (LNSCompFE v1.1.0)##
+## Actual ##
+
+Ninguna modificación por el momento.
+
+Sin embargo esta son la cosas que deseo añadir:
+
+* Ya que se guardan las estadísticas... estaría bien mostrar en alguna parte el número de intentos; la mayor y la menos puntuación grabada.
+* Mirar lo de poder grabar desde un estado preestablecido.
+
+## LNSCompFE v1.1.0 ##
+
+[Publicada el 29/08/18](https://github.com/Chixpy/LNSCompFE/releases/tag/v1.1.0)
 
 * Arreglado un pequeño bug, cuando se limpiaba la lista de juegos en la configuraciónla imagen del último juego seleccionado antes de borralo se seguía mostrando.
-* Añadida en la ayuda que pasa si no se encuentra la clave del juego o hay una línea vacía.
-* Añadida en la configuración la posibilidad de poder añadir parámetros en la línea de comandos de cada una de las acciones. Algunos parámetros son fijos para el correcto uso del programa.
+* Añadida en la ayuda que pasa si no se encuentra la clave del juego o hay una línea vacía en la configuración.
+* Añadida en la configuración la posibilidad de poder añadir parámetros en la línea de comandos de cada una de las acciones. Algunos parámetros son fijos para el correcto uso del programa en cada opción.
+* Se captura la salida por consola de MAME:
+  * Al grabar un INP, se muestra en el formulario para grabar el INP tras salir. De esta forma se sabe con más precisión el tiempo que ha durado la grabación y la velocidad que se ha hecho.
+  * Al reproducir un INP y grabar un AVI, al salir se muestra en un mensaje del sistema para ver la fecha y hora de grabación, así como la velocidad media a la que fue grabado (y reproducido).
+  * Aparte se ha añadido el parámetro ´-inplayout standard´ para que no se muestre un error propio del WolfMAME (en versiones anteriores a la 0.185 o así).
+  * Y además, en teoría, si hay algún problema con algún parámetro del usuario se podrá ver el error.
 
 ## LNSCompFE v1.0.3 ##
 
