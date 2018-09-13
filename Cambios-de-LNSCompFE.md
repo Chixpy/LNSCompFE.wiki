@@ -13,7 +13,7 @@ Sin embargo esta son la cosas que deseo añadir:
 
 [Publicada el 29/08/18](https://github.com/Chixpy/LNSCompFE/releases/tag/v1.1.0)
 
-* Arreglado un pequeño bug, cuando se limpiaba la lista de juegos en la configuraciónla imagen del último juego seleccionado antes de borralo se seguía mostrando.
+* Arreglado un pequeño bug, cuando se limpiaba la lista de juegos en la configuración la imagen del último juego seleccionado antes de borrarlo se seguía mostrando.
 * Añadida en la ayuda que pasa si no se encuentra la clave del juego o hay una línea vacía en la configuración.
 * Añadida en la configuración la posibilidad de poder añadir parámetros en la línea de comandos de cada una de las acciones. Algunos parámetros son fijos para el correcto uso del programa en cada opción.
 * Se captura la salida por consola de MAME:
