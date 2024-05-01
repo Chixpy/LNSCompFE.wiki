@@ -54,5 +54,5 @@ Estas son algunas diferencias en su funcionamiento básico:
 | -------------- |:-------:|:---------:|
 | Número de juegos | :worried: 3 | :smile: Los que se quieran, tal vez limitado por el tamaño de los Radio Buttons |
 | Es obligatorio que el programa se encuentre en el mismo directorio de (Wolf)MAME | :worried: Sí | :smile: No |
-| 32/64bits | :smile: Ambos | :smile: Compilado en 32bits para disfrute de todos |
+| 32/64bits | :smile: Ambos | :worried: A partir de la 1.1.2.14 compilado en 64bits |
 | Deben dejarse los directorios por defecto para NVRAM, HI y DIFF, y se fuerza a usar el directorio INP | :worried: Sí | :smile: No |
